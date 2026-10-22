@@ -1,0 +1,34 @@
+FLIGHTKIT EFB - APPLICATION INSTALLABLE (iPad / Android)
+=========================================================
+
+Ce dossier contient l'application complète. Pour qu'elle s'installe comme une vraie
+application (plein écran, sans barre Safari, utilisable sans réseau), il faut la mettre
+sur Internet à une adresse en https. Le lien claude.ai ne permet pas cela.
+
+1) METTRE LES FICHIERS EN LIGNE (gratuit, 5 minutes)
+   Choisis un seul service :
+   - Netlify Drop : va sur app.netlify.com/drop, glisse le dossier "flightkit-app".
+   - Cloudflare Pages ou GitHub Pages : envoie les fichiers du dossier.
+   Tu obtiens une adresse du type https://ton-nom.netlify.app
+
+2) INSTALLER SUR L'IPAD
+   - Ouvre l'adresse dans Safari, en étant connecté à Internet (la première fois).
+   - Touche le bouton Partager, puis "Sur l'écran d'accueil", puis "Ajouter".
+   - Ouvre ensuite l'application par son icône : elle prend tout l'écran.
+
+3) INSTALLER SUR ANDROID
+   - Ouvre l'adresse dans Chrome, puis menu (3 points) > "Installer l'application".
+
+4) UTILISATION SANS RÉSEAU
+   Après la première ouverture, l'application fonctionne sans réseau.
+
+5) FAIRE UNE MISE À JOUR (par exemple la base des aérodromes chaque mois)
+   - Remplace le fichier index.html par la nouvelle version.
+   - Dans le fichier sw.js, change le numéro de la ligne  const CACHE = 'flightkit-v1';
+     (par exemple flightkit-v2). Sans cela, les tablettes gardent l'ancienne version.
+   - Remets les fichiers en ligne. Les tablettes se mettent à jour à la deuxième ouverture
+     avec du réseau.
+
+À SAVOIR
+ - Les saisies de chaque tablette (avions, réglages) restent sur cette tablette.
+ - L'application reste une aide : à vérifier avec le manuel de vol avant tout vol.
