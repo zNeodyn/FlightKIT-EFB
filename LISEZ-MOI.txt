@@ -1,34 +1,32 @@
-FLIGHTKIT EFB - APPLICATION INSTALLABLE (iPad / Android)
-=========================================================
+MYPERF TOOLKIT v1.1 - METTRE A JOUR LE SITE
+===========================================
 
-Ce dossier contient l'application complète. Pour qu'elle s'installe comme une vraie
-application (plein écran, sans barre Safari, utilisable sans réseau), il faut la mettre
-sur Internet à une adresse en https. Le lien claude.ai ne permet pas cela.
+Fichiers à envoyer sur GitHub (ils remplacent les anciens) :
+   - index.html            (l'application)
+   - sw.js                 (numéro de version du cache : myperf-v1.1)
+   - manifest.webmanifest  (nouveau nom)
+   - icon-180.png, icon-192.png, icon-512.png  (nouvelle icône)
 
-1) METTRE LES FICHIERS EN LIGNE (gratuit, 5 minutes)
-   Choisis un seul service :
-   - Netlify Drop : va sur app.netlify.com/drop, glisse le dossier "flightkit-app".
-   - Cloudflare Pages ou GitHub Pages : envoie les fichiers du dossier.
-   Tu obtiens une adresse du type https://ton-nom.netlify.app
+1) SUR GITHUB
+   - Ouvre le dépôt, puis "Add file" > "Upload files".
+   - Glisse les 6 fichiers, puis "Commit changes".
+   - Attends une à deux minutes.
 
-2) INSTALLER SUR L'IPAD
-   - Ouvre l'adresse dans Safari, en étant connecté à Internet (la première fois).
-   - Touche le bouton Partager, puis "Sur l'écran d'accueil", puis "Ajouter".
-   - Ouvre ensuite l'application par son icône : elle prend tout l'écran.
+2) SUR L'IPAD
+   - Ouvre l'application DEUX fois, avec du réseau.
+   - L'écran de démarrage doit afficher "v1.1 · AirportDB ...".
+   - Pour voir le NOUVEAU NOM et la NOUVELLE ICÔNE sur l'écran d'accueil :
+     supprime l'ancienne icône, ouvre le site dans Safari,
+     Partager > "Sur l'écran d'accueil". (iOS garde le nom et l'icône d'origine.)
+   - Les données (avions, saisies, checklists) sont stockées par site : si l'adresse
+     ne change pas, elles sont conservées, même en réinstallant l'icône.
 
-3) INSTALLER SUR ANDROID
-   - Ouvre l'adresse dans Chrome, puis menu (3 points) > "Installer l'application".
+3) POUR LES PROCHAINES VERSIONS
+   - Remplace index.html, et change le numéro dans sw.js
+     (ligne  const CACHE = 'myperf-v1.1';  puis v1.2, v1.3, etc.).
+   - Sans ce changement, les tablettes gardent l'ancienne version.
 
-4) UTILISATION SANS RÉSEAU
-   Après la première ouverture, l'application fonctionne sans réseau.
-
-5) FAIRE UNE MISE À JOUR (par exemple la base des aérodromes chaque mois)
-   - Remplace le fichier index.html par la nouvelle version.
-   - Dans le fichier sw.js, change le numéro de la ligne  const CACHE = 'flightkit-v1';
-     (par exemple flightkit-v2). Sans cela, les tablettes gardent l'ancienne version.
-   - Remets les fichiers en ligne. Les tablettes se mettent à jour à la deuxième ouverture
-     avec du réseau.
-
-À SAVOIR
- - Les saisies de chaque tablette (avions, réglages) restent sur cette tablette.
+A SAVOIR
+ - Le bouton "Mettre à jour la base (OurAirports)" de la page Réglage ne marche que sur
+   l'application hébergée (GitHub), avec du réseau.
  - L'application reste une aide : à vérifier avec le manuel de vol avant tout vol.

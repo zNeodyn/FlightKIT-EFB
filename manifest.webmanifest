@@ -1,6 +1,6 @@
 {
-  "name": "FlightKIT EFB",
-  "short_name": "FlightKIT",
+  "name": "myPERF Toolkit",
+  "short_name": "myPERF",
   "description": "EFB for general aviation: loadsheet, take-off and landing performance, checklists",
   "start_url": "./",
   "scope": "./",

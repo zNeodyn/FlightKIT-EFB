@@ -1,6 +1,6 @@
-// FlightKIT EFB - offline service worker.
+// myPERF Toolkit - offline service worker.
 // Change CACHE each time you publish a new index.html so that the tablets pick up the update.
-const CACHE = 'flightkit-';
+const CACHE = 'myperf-v1.1';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
